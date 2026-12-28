@@ -1,0 +1,168 @@
+{
+  "paper_inputs": {
+    "chamber_height_mm": 300,
+    "chamber_inner_diameter_mm": 360,
+    "electrode_gap_mm": 60,
+    "electrode_gap_max_mm": 100,
+    "measurement_plane_above_bottom_electrode_mm": 30,
+    "rf_frequency_MHz": 13.56,
+    "rf_power_max_W": 600,
+    "dc_bias_V": 2000
+  },
+  "assumptions": {
+    "material": "304L stainless steel (assumed)",
+    "shell_wall_mm": 5,
+    "flange_thickness_mm": 18,
+    "flange_outer_diameter_mm": 220,
+    "flange_bolt_circle_diameter_mm": 194,
+    "flange_bolt_hole_diameter_mm": 10,
+    "flange_bolt_count": 12,
+    "electrode_diameter_mm": 140,
+    "electrode_thickness_mm": 15,
+    "bottom_electrode_bottom_z_mm": 20,
+    "graphite_tile_diameter_mm": 130,
+    "graphite_tile_thickness_mm": 5,
+    "port_tube_lengths_mm": {
+      "35CF": 35,
+      "63CF": 55
+    },
+    "cf_flange_outer_diameter_mm": {
+      "35CF": 70,
+      "63CF": 114
+    },
+    "cf_flange_thickness_mm": {
+      "35CF": 12,
+      "63CF": 16
+    },
+    "cf_bolt_circle_diameter_mm": {
+      "35CF": 58,
+      "63CF": 92
+    },
+    "cf_bolt_hole_diameter_mm": {
+      "35CF": 7,
+      "63CF": 9
+    },
+    "cf_bolt_count": {
+      "35CF": 6,
+      "63CF": 8
+    },
+    "port_tube_outer_diameter_mm": {
+      "35CF": 38,
+      "63CF": 70
+    },
+    "port_bore_diameter_mm": {
+      "35CF": 35,
+      "63CF": 63
+    },
+    "port_layout": [
+      {
+        "name": "chip_63CF",
+        "size": "63CF",
+        "angle_deg": 0,
+        "z_role": "chip"
+      },
+      {
+        "name": "viewport_35CF",
+        "size": "35CF",
+        "angle_deg": 90,
+        "z_mm": 220
+      },
+      {
+        "name": "gas_inlet_35CF",
+        "size": "35CF",
+        "angle_deg": 180,
+        "z_mm": 235
+      },
+      {
+        "name": "gauge_35CF",
+        "size": "35CF",
+        "angle_deg": 270,
+        "z_mm": 220
+      },
+      {
+        "name": "pump_63CF",
+        "size": "63CF",
+        "angle_deg": 180,
+        "z_mm": 55
+      }
+    ],
+    "viewport_window_diameter_mm": 25,
+    "viewport_window_thickness_mm": 8,
+    "chip": {
+      "length_mm": 30,
+      "width_mm": 20,
+      "thickness_mm": 1,
+      "carrier_length_mm": 42,
+      "carrier_width_mm": 30,
+      "carrier_thickness_mm": 5,
+      "key_width_mm": 5,
+      "retaining_clip_thickness_mm": 2,
+      "protective_window_diameter_mm": 24,
+      "protective_window_thickness_mm": 2,
+      "shutter_thickness_mm": 2,
+      "arm_outer_diameter_mm": 12,
+      "arm_inner_diameter_mm": 8,
+      "chip_face_radius_from_axis_mm": 95,
+      "feedthrough_names": [
+        "S11",
+        "S21",
+        "temperature"
+      ]
+    },
+    "external_components": {
+      "rf_matching_box": [
+        160,
+        100,
+        80
+      ],
+      "rf_generator_box": [
+        220,
+        160,
+        100
+      ],
+      "turbo_pump_diameter_mm": 140,
+      "turbo_pump_length_mm": 180,
+      "rotary_pump_box": [
+        300,
+        140,
+        160
+      ],
+      "gauge_controller_box": [
+        180,
+        100,
+        60
+      ],
+      "mfc_box": [
+        220,
+        100,
+        70
+      ],
+      "rga_box": [
+        180,
+        120,
+        80
+      ],
+      "dc_bias_supply_box": [
+        220,
+        140,
+        100
+      ],
+      "pirani_gauge_box": [
+        45,
+        45,
+        100
+      ],
+      "penning_gauge_box": [
+        55,
+        55,
+        120
+      ],
+      "cold_cathode_gauge_box": [
+        55,
+        55,
+        120
+      ]
+    },
+    "collision_clearance_mm": 2
+  }
+}
